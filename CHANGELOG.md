@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.8.4](https://github.com/Levdbas/Basebuilder/compare/6.8.3...6.8.4) (2026-12-02)
+
+
+### 🐛 Bug Fixes
+
+* **webpack:** update moduleIds optimization based on watch mode ([069ef6a](https://github.com/Levdbas/Basebuilder/commit/069ef6a0d22dda1101fae18a521a5e24c74ec4d8))
+
 ## [6.8.3](https://github.com/Levdbas/Basebuilder/compare/6.8.2...6.8.3) (2026-10-13)
 
 
