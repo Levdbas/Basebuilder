@@ -168,7 +168,7 @@ const webpackConfig = {
         }),
     ],
     optimization: {
-        moduleIds: 'size',
+        moduleIds: watchMode ? 'deterministic' : 'size',
         splitChunks: {
             chunks: 'all',
             cacheGroups: {
