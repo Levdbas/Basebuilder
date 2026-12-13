@@ -26,28 +26,40 @@ yarn add basebuilder-config
 },
 ```
 
-### 4. Make sure the following file exist: `resources/assets/config.json`
+### 4. Make sure the following file exists: `assets/config.json`
 
-An example config file is located in `node_modules/basebuilder-config/config.json`
+BaseBuilder looks for `assets/config.json` relative to the folder you run it from (the folder with your `package.json`). See [Overwrite config.json file location](#overwrite-configjson-file-location) to use another path.
+
+An example config file is located in `node_modules/basebuilder-config/example/config.json`
 
 ## How to eject
 
-We'll probably make an eject script in the future. For now. Do the following steps:
+There is no eject command. To run the webpack config without the `basebuilder-config` CLI, do the following steps:
 
-1. add packages from `basebuilder-config/package.json` to your own `package.json`.
+1. add the `dependencies` from `basebuilder-config/package.json` to your own `package.json`.
 
-2. add the following scripts to your `package.json`.
+2. copy these files from `node_modules/basebuilder-config/src` into a folder in your project root, for example `basebuilder/`. Keep the same folder layout, because the files require each other by relative path:
+
+```
+basebuilder/
+├── build/                      (from src/build: webpack.config.js, postcss.config.js)
+├── config.js                   (from src/config.js)
+└── helpers/
+    └── publicpath-entry.js     (from src/helpers/publicpath-entry.js)
+```
+
+3. add the following scripts to your `package.json`.
 
 ```json
     "scripts": {
         "dev": "npm run development",
-        "development": "NODE_ENV=development webpack --mode development --config assets/build/webpack.config.js",
-        "watch": "NODE_ENV=development webpack --mode development --watch --config assets/build/webpack.config.js",
-        "production": "NODE_ENV=production webpack --mode production --config assets/build/webpack.config.js"
+        "development": "NODE_ENV=development webpack --mode development --config basebuilder/build/webpack.config.js",
+        "watch": "NODE_ENV=development webpack --mode development --watch --config basebuilder/build/webpack.config.js",
+        "production": "NODE_ENV=production webpack --mode production --config basebuilder/build/webpack.config.js"
     },
 ```
 
-3. copy `basebuilder-config/build` folder to your projects assets folder in the project root.
+Note: the `watch` script above only rebuilds on changes. The BrowserSync proxy and hot reloading of `basebuilder-config watch` live in `src/tasks/watch.js` and are not part of the webpack config.
 
 ## Overwrite config.json file location
 
