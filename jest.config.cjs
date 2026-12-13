@@ -1,7 +1,7 @@
 module.exports = {
     testEnvironment: 'node',
-    testMatch: ['<rootDir>/__tests__/**/*.test.js'],
-    setupFilesAfterEnv: ['<rootDir>/__tests__/support/setup.js'],
+    testMatch: ['<rootDir>/tests/**/*.test.js'],
+    setupFilesAfterEnv: ['<rootDir>/tests/support/setup.js'],
     transform: {},
     clearMocks: true,
     restoreMocks: true,
