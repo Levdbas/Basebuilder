@@ -5,7 +5,7 @@ const { spawnSync } = require('child_process');
 
 const repoRoot = path.join(__dirname, '../..');
 const cli = path.join(repoRoot, 'src/index.js');
-const sourceAssets = path.join(repoRoot, 'tests/assets');
+const sourceAssets = path.join(repoRoot, 'tests/fixtures/assets');
 const originalCwd = process.cwd();
 const originalEnv = { ...process.env };
 const originalArgv = [...process.argv];
@@ -20,8 +20,8 @@ const defaultConfig = {
     scssSettingsFolder: '01-settings/',
 };
 
-// yarn/npm expose package.json "config" as env vars, which would
-// otherwise point config.js at the repository's own tests/ fixture.
+// yarn/npm expose package.json "config" as env vars (npm_package_config_userConfig),
+// which would otherwise override the config.json location inside the fixture.
 function cleanEnv(extra = {}) {
     const env = { ...process.env, NO_UPDATE_NOTIFIER: '1', ...extra };
     for (const key of Object.keys(env)) {
@@ -65,10 +65,7 @@ function writeConfig(overrides = {}, location = 'assets/config.json') {
 // Copies the shipped sample assets into the fixture and links the
 // repository's node_modules so webpack can resolve loaders and bootstrap.
 function createProject(overrides = {}) {
-    fs.cpSync(sourceAssets, path.join(fixtureRoot, 'assets'), {
-        recursive: true,
-        filter: source => path.basename(source) !== 'config.json',
-    });
+    fs.cpSync(sourceAssets, path.join(fixtureRoot, 'assets'), { recursive: true });
     fs.symlinkSync(path.join(repoRoot, 'node_modules'), path.join(fixtureRoot, 'node_modules'), 'dir');
     writeConfig(overrides);
     return fixtureRoot;

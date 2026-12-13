@@ -2,6 +2,7 @@
 
 # Exclude development and test files from exports
 /tests export-ignore
+/jest.config.cjs export-ignore
 /.github export-ignore
 npm-publish.yml export-ignore
 workspace.code-workspace export-ignore
