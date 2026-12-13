@@ -16,4 +16,5 @@ jobs:
                   node-version: 'lts/*'
                   package-manager-cache: false # never use caching in release builds
             - run: yarn install --frozen-lockfile
+            - run: yarn test
             - run: npm publish
