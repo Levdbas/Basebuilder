@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.8.5](https://github.com/Levdbas/Basebuilder/compare/6.8.4...6.8.5) (2026-12-13)
+
+
+### ⚙️ Miscellaneous Tasks
+
+* pin Studio-Lemon/workflows to v1 ([#28](https://github.com/Levdbas/Basebuilder/issues/28)) ([8bd77bc](https://github.com/Levdbas/Basebuilder/commit/8bd77bcfd690622b0b467672ff5c898a48985f86))
+
 ## [6.8.4](https://github.com/Levdbas/Basebuilder/compare/6.8.3...6.8.4) (2026-12-02)
 
 
