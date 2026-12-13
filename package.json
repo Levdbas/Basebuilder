@@ -18,15 +18,9 @@
         "src",
         "example"
     ],
-    "config": {
-        "userConfig": "/tests/assets/config.json"
-    },
     "scripts": {
         "test": "jest --runInBand",
-        "test:coverage": "jest --runInBand --coverage",
-        "test-dev": "node src/index.js development",
-        "test-production": "node src/index.js production",
-        "test-watch": "node src/index.js watch"
+        "test:coverage": "jest --runInBand --coverage"
     },
     "dependencies": {
         "@babel/core": "^8.0",

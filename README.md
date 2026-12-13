@@ -83,10 +83,10 @@ yarn test:coverage
 yarn test --testNamePattern="production build"
 ```
 
-The Jest suite in `__tests__/` runs serially because the config reads `process.cwd()` when it loads. Each test gets a temporary directory, so the sample theme in `tests/` and the files in your working tree are never written to.
+The Jest suite in `tests/` runs serially because the config reads `process.cwd()` when it loads. Each test gets a temporary directory, so `tests/fixtures/` and the files in your working tree are never written to.
 
 - `config`, `webpack-config`, `postcss-config`, `file-size` and `public-path-entry` load the modules in-process and check the resulting configuration, including the error paths that call `process.exit`.
 - `cli` runs `src/index.js` in a subprocess for `--version`, help output and parser errors.
-- `build` copies the sample assets from `tests/assets` into a temporary project and runs real `development` and `production` builds, then checks the generated files, manifest, palette and error output.
+- `build` copies the sample assets from `tests/fixtures/assets` into a temporary project and runs real `development` and `production` builds, then checks the generated files, manifest, palette and error output.
 
 The `watch` task starts BrowserSync and is not covered by automated tests.
