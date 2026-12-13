@@ -1,5 +1,27 @@
 # Changelog
 
+## [6.8.6](https://github.com/Levdbas/Basebuilder/compare/6.8.5...6.8.6) (2026-12-13)
+
+
+### 📚 Documentation
+
+* fix stale config and eject paths in README ([#30](https://github.com/Levdbas/Basebuilder/issues/30)) ([b592390](https://github.com/Levdbas/Basebuilder/commit/b592390a23328c79c6b199ac2077fe8e958aa7f3))
+
+
+### 🧪 Testing
+
+* add Jest test suite and CI workflow ([#41](https://github.com/Levdbas/Basebuilder/issues/41)) ([0975704](https://github.com/Levdbas/Basebuilder/commit/097570459005214887646c8342b90791b8699897))
+
+
+### ⚙️ Miscellaneous Tasks
+
+* add npm package ecosystem configuration to dependabot.yml ([b75cd4f](https://github.com/Levdbas/Basebuilder/commit/b75cd4f18751b7e90cddb861bf88dd4e2ac050c6))
+* **deps:** bump actions/checkout from 6.1.0 to 7.0.1 ([#34](https://github.com/Levdbas/Basebuilder/issues/34)) ([6d3d99f](https://github.com/Levdbas/Basebuilder/commit/6d3d99f0f1fff7c2b646aa006495aaeb9cd14ceb))
+* **deps:** bump actions/checkout from 6.1.0 to 7.0.1 ([#43](https://github.com/Levdbas/Basebuilder/issues/43)) ([0bdb892](https://github.com/Levdbas/Basebuilder/commit/0bdb8922e603f0754f61bb446df103c365109357))
+* pin actions to commit SHAs (S12) ([#33](https://github.com/Levdbas/Basebuilder/issues/33)) ([e3fb1ea](https://github.com/Levdbas/Basebuilder/commit/e3fb1eac5eeb5f387150293ca8193a1852e05f3b))
+* update dependabot configuration to disable npm version updates and limit open PRs ([ee9398d](https://github.com/Levdbas/Basebuilder/commit/ee9398dfa97edb7335817a63d28c46d1499d9d05))
+* upgrade cssnano, webpack-manifest-plugin and dependency extraction plugin, add Dependabot (C20, C21) ([#32](https://github.com/Levdbas/Basebuilder/issues/32)) ([c50feb1](https://github.com/Levdbas/Basebuilder/commit/c50feb109ee3e7b580328697fc436930bdc4c90a))
+
 ## [6.8.5](https://github.com/Levdbas/Basebuilder/compare/6.8.4...6.8.5) (2026-12-13)
 
 
