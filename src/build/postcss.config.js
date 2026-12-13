@@ -7,9 +7,9 @@ const postcssConfig = {
 if (process.env.NODE_ENV === 'production') {
 	postcssConfig.plugins.push(
 		require('cssnano')({
-			// use the safe preset so that it doesn't
-			// mutate or remove code from our css
-			preset: ['default', { discardComments: { removeAll: true }, calc: false }],
+			// default preset, but leave calc() alone and strip all comments
+			disable: ['calc'],
+			options: { discardComments: { removeAll: true } },
 		}),
 	);
 }
