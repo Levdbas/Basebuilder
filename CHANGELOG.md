@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.8.7](https://github.com/Levdbas/Basebuilder/compare/6.8.6...6.8.7) (2026-12-18)
+
+
+### 🐛 Bug Fixes
+
+* **webpack:** allow palette asset outside output path ([32a6201](https://github.com/Levdbas/Basebuilder/commit/32a6201ce077f60fb6cb5b0323ed581a19827b25))
+
 ## [6.8.6](https://github.com/Levdbas/Basebuilder/compare/6.8.5...6.8.6) (2026-12-13)
 
 
