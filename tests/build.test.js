@@ -17,6 +17,7 @@ describe('production build', () => {
         expect(result.status).toBe(0);
         expect(result.stdout).toContain(`Running Basebuilder ${version}`);
         expect(result.stdout).toContain('Compiled successfully');
+        expect(result.stdout).not.toContain('Compiled with warnings');
         expect(result.stdout).toContain('Total size:');
 
         const files = manifest();

@@ -32,6 +32,7 @@ const webpackConfig = {
         filename: devMode ? 'scripts/[name].js' : 'scripts/[name].[contenthash].js',
         chunkFilename: devMode ? 'scripts/[name].bundle.js' : 'scripts/[name].bundle.[contenthash].js',
         path: config.path.dist,
+        allowOutside: [path.resolve(config.path.dist, '..')],
         publicPath: config.path.public,
         pathinfo: false,
         clean: true
